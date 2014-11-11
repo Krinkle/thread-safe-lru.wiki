@@ -10,4 +10,4 @@ Tested with benchmark.cpp with container size of 10000, demand size set to achie
 
 ![](http://tstarling.com/stuff/thread-safe-lru/comparison.png)
 
-![](http://tstarling.com/stuff/thread-safe-lru/single-thread.png)
+![](http://tstarling.com/stuff/thread-safe-lru/single-thread.png?1)
